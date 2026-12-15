@@ -17,4 +17,4 @@
   Bases de datos: conectar PHP con MySQL y hacer operaciones CRUD (crear, leer, actualizar y borrar datos).
   Seguridad: aplicar buenas prácticas de OWASP, cifrado de datos y prevención de inyección SQL.
 - **Objetivos y expectativas de aprendizaje:**
-- Desarrollar aplicaciones web dinámicas y seguras usando tecnologías frontend y backend, con programación orientada a objetos, diseño de interfaces, bases de datos relacionales y seguridad informática, siguiendo estándares    y buenas prácticas.
+- Desarrollar aplicaciones web dinámicas y seguras usando tecnologías frontend y backend, con programación orientada a objetos, diseño de interfaces, bases de datos relacionales y seguridad informática, siguiendo estándares    y buenas prácticas
